@@ -1,0 +1,487 @@
+
+/* =================================
+   GLOBAL STYLING
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #F7F5FC;
+  color: #30264A;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 30px;
+}
+
+/* =================================
+   MAIN HEADER
+================================= */
+
+.app-container > h1 {
+  background: linear-gradient(120deg, #382064, #7046C5, #9674E5);
+  color: white;
+  text-align: center;
+  padding: 28px;
+  border-radius: 16px;
+  letter-spacing: 2px;
+  font-size: 28px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 25px rgba(91, 54, 156, 0.2);
+}
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: white;
+  padding: 17px;
+  border-radius: 14px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 18px rgba(48, 32, 74, 0.08);
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #55358E;
+  font-weight: 600;
+  padding: 13px 24px;
+  border-radius: 9px;
+  transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+  background: #7046C5;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* =================================
+   HEADINGS
+================================= */
+
+h2 {
+  color: #432477;
+  font-size: 25px;
+  margin-bottom: 22px;
+}
+
+h3 {
+  color: #7046C5;
+  font-size: 19px;
+  margin: 20px 0 15px;
+}
+
+p {
+  color: #706783;
+  margin: 12px 0;
+}
+
+/* =================================
+   DASHBOARD CARDS
+================================= */
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: linear-gradient(135deg, #7046C5, #9674E5);
+  color: white;
+  padding: 27px;
+  border-radius: 17px;
+  box-shadow: 0 7px 20px rgba(112, 70, 197, 0.18);
+  transition: all 0.3s ease;
+}
+
+.card:nth-child(2) {
+  background: linear-gradient(135deg, #8055D0, #B18AEF);
+}
+
+.card:nth-child(3) {
+  background: linear-gradient(135deg, #59369C, #8862D0);
+}
+
+.card:nth-child(4) {
+  background: linear-gradient(135deg, #382064, #7046C5);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(112, 70, 197, 0.25);
+}
+
+.card h3 {
+  color: white;
+  font-size: 16px;
+  margin: 0 0 16px;
+}
+
+.card h2 {
+  color: white;
+  font-size: 30px;
+  margin: 0;
+}
+
+/* =================================
+   DASHBOARD SECTIONS
+================================= */
+
+.low-stock-section {
+  background: white;
+  padding: 27px;
+  border-radius: 17px;
+  margin-bottom: 28px;
+  box-shadow: 0 5px 20px rgba(48, 32, 74, 0.07);
+}
+
+/* =================================
+   FORMS
+================================= */
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 18px rgba(48, 32, 74, 0.07);
+}
+
+/* =================================
+   INPUTS AND DROPDOWNS
+================================= */
+
+input,
+select {
+  padding: 13px 16px;
+  border: 1px solid #DDD3F0;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  background: #FCFBFF;
+  color: #30264A;
+  min-width: 160px;
+  flex: 1;
+  transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-color: #8057CF;
+  box-shadow: 0 0 0 3px rgba(128, 87, 207, 0.15);
+}
+
+/* =================================
+   BUTTONS
+================================= */
+
+button {
+  background: linear-gradient(120deg, #7046C5, #8B65D6);
+  color: white;
+  border: none;
+  padding: 12px 21px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #432477;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(67, 36, 119, 0.2);
+}
+
+/* =================================
+   TABLES
+================================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 13px;
+  overflow: hidden;
+  margin: 15px 0 30px;
+  box-shadow: 0 4px 16px rgba(48, 32, 74, 0.06);
+}
+
+thead {
+  background: #55358E;
+  color: white;
+}
+
+th {
+  padding: 16px;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+}
+
+td {
+  padding: 15px;
+  font-size: 14px;
+  text-align: center;
+  color: #423858;
+  border-bottom: 1px solid #EEEAF5;
+}
+
+tbody tr:hover {
+  background: #F7F3FF;
+}
+
+td button {
+  margin: 3px;
+  padding: 9px 14px;
+}
+
+/* =================================
+   STOCK STATUS BADGES
+================================= */
+
+/* NORMAL STOCK - GREEN */
+
+.in-stock-badge {
+  display: inline-block;
+  background: #DCFCE7;
+  color: #15803D;
+  border: 1px solid #86EFAC;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* LOW STOCK - BRIGHT RED */
+
+.low-stock-badge {
+  display: inline-block;
+  background: #FF0000;
+  color: #FFFFFF;
+  border: 1px solid #DC0000;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* OUT OF STOCK - DARK RED */
+
+.out-stock-badge {
+  display: inline-block;
+  background: #991B1B;
+  color: #FFFFFF;
+  border: 1px solid #7F1D1D;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+  .app-container {
+    padding: 14px;
+  }
+
+  .app-container > h1 {
+    font-size: 21px;
+    padding: 20px;
+  }
+
+  .navbar {
+    gap: 6px;
+  }
+
+  .navbar a {
+    padding: 10px 13px;
+    font-size: 13px;
+  }
+
+  .dashboard-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  input,
+  select,
+  form button {
+    width: 100%;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 450px) {
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== BOLD & CLEAR TYPOGRAPHY ===== */
+
+body {
+  font-weight: 500;
+}
+
+/* Main heading */
+.app-container > h1 {
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* Section headings */
+h2 {
+  font-weight: 800;
+}
+
+h3 {
+  font-weight: 750;
+}
+
+/* Navigation */
+.navbar a {
+  font-weight: 700;
+}
+
+/* Dashboard cards */
+.card h3 {
+  font-weight: 700;
+}
+
+.card h2 {
+  font-weight: 800;
+}
+
+/* Table headings */
+th {
+  font-weight: 800;
+  font-size: 15px;
+}
+
+/* Table content */
+td {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Stock alerts */
+.low-stock-badge,
+.out-stock-badge,
+.in-stock-badge {
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+/* Buttons */
+button {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+/* Form labels and inputs */
+input,
+select {
+  font-weight: 500;
+}
+
+/* =================================
+   LOGIN AND REGISTER PAGE
+================================= */
+
+.auth-container {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.auth-container form {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 18px;
+  padding: 35px;
+  margin: 0;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(91, 54, 156, 0.15);
+}
+
+.auth-container h2 {
+  text-align: center;
+  color: #432477;
+  font-size: 25px;
+  margin: 0 0 10px;
+}
+
+.auth-container input {
+  width: 100%;
+  min-width: 0;
+  flex: none;
+  padding: 14px;
+  border: 1px solid #DDD3F0;
+  border-radius: 9px;
+  background: #FCFBFF;
+  font-size: 15px;
+}
+
+.auth-container button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(120deg, #7046C5, #8B65D6);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-container button:hover {
+  background: #432477;
+}
+
+.auth-container p {
+  text-align: center;
+  margin: 0;
+  color: #706783;
+}
+
+.auth-container a {
+  color: #7046C5;
+  font-weight: 700;
+}
+

@@ -1,0 +1,109 @@
+{
+  "products": [
+    {
+      "name": "Gimikki",
+      "categoryId": "IRoE5ysceRk",
+      "price": 50,
+      "quantity": 20,
+      "minStock": 10,
+      "description": "Earings",
+      "id": "BRM00TtJ-PY"
+    },
+    {
+      "name": "Sofa",
+      "categoryId": "TOqA6zJ9hnc",
+      "price": 50000,
+      "quantity": 3,
+      "minStock": 6,
+      "description": "Comfortable",
+      "id": "qgvOt_buz-M"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Accessories",
+      "description": "Girls Favourite",
+      "id": "IRoE5ysceRk"
+    },
+    {
+      "name": "Furniture",
+      "description": "Every home needs",
+      "id": "TOqA6zJ9hnc"
+    },
+    {
+      "name": "Electronics",
+      "description": "Givesyou power",
+      "id": "AeHxphQJlkc"
+    }
+  ],
+  "stockHistory": [
+    {
+      "productId": "BRM00TtJ-PY",
+      "productName": "Gimikki",
+      "type": "OUT",
+      "quantity": 50,
+      "previousStock": 100,
+      "newStock": 50,
+      "date": "2026-11-30T10:00:14.325Z",
+      "remarks": "Good",
+      "id": "I7OsL--P0ak"
+    },
+    {
+      "productId": "BRM00TtJ-PY",
+      "productName": "Gimikki",
+      "type": "OUT",
+      "quantity": 45,
+      "previousStock": 50,
+      "newStock": 5,
+      "date": "2026-11-30T10:00:38.361Z",
+      "remarks": "Good",
+      "id": "7ykv0rQNRLA"
+    },
+    {
+      "productId": "qgvOt_buz-M",
+      "productName": "Sofa",
+      "type": "OUT",
+      "quantity": 2,
+      "previousStock": 20,
+      "newStock": 18,
+      "date": "30/11/2026, 3:41:11 pm",
+      "remarks": "Nice Sofa",
+      "id": "gkvO9SAJv9M"
+    },
+    {
+      "productId": "BRM00TtJ-PY",
+      "productName": "Gimikki",
+      "type": "IN",
+      "quantity": 30,
+      "previousStock": 5,
+      "newStock": 35,
+      "date": "30/11/2026, 3:43:48 pm",
+      "remarks": "Colourful",
+      "id": "VOXzO2I18L0"
+    },
+    {
+      "productId": "qgvOt_buz-M",
+      "productName": "Sofa",
+      "type": "OUT",
+      "quantity": 15,
+      "previousStock": 18,
+      "newStock": 3,
+      "date": "30/11/2026, 3:44:22 pm",
+      "remarks": "wowww",
+      "id": "kZm4No8vNS0"
+    },
+    {
+      "productId": "BRM00TtJ-PY",
+      "productName": "Gimikki",
+      "type": "OUT",
+      "quantity": 35,
+      "previousStock": 35,
+      "newStock": 0,
+      "date": "30/11/2026, 3:44:59 pm",
+      "remarks": "Brilliant",
+      "id": "1MX9icZseB0"
+    }
+  ],
+  "suppliers": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
