@@ -1,10 +1,16 @@
 const express = require('express');
 const cors = require('cors');
 const mongoose = require('mongoose');
+
+const bcrypt = require('bcryptjs');
+const User = require('./models/User');
+
 require('dotenv').config();
+
 const Product = require('./models/Product');
 const Category = require('./models/Category');
 const StockHistory = require('./models/StockHistory');
+
 const app = express();
 
 app.use(express.json());
@@ -13,6 +19,76 @@ app.use(cors());
 app.get('/', (req, res) => {
     res.send("Stock Management Backend Running");
 });
+// USER REGISTRATION
+app.post('/register', async (req, res) => {
+    try {
+        const { email, password } = req.body;
+
+        const existingUser = await User.findOne({ email });
+
+        if (existingUser) {
+            return res.status(409).json({
+                message: "Email Already Registered"
+            });
+        }
+
+        const hashedPassword = await bcrypt.hash(password, 10);
+
+        const newUser = new User({
+            email,
+            password: hashedPassword
+        });
+
+        await newUser.save();
+
+        res.status(201).json({
+            message: "Registration Successful"
+        });
+
+    } catch (err) {
+        res.status(500).json({
+            message: "Registration Failed"
+        });
+    }
+});
+
+// USER LOGIN
+app.post('/login', async (req, res) => {
+    try {
+        const { email, password } = req.body;
+
+        // Find user
+        const existingUser = await User.findOne({ email });
+
+        if (!existingUser) {
+            return res.status(401).json({
+                message: "Invalid Email or Password"
+            });
+        }
+
+        // Compare password
+        const isMatch = await bcrypt.compare(
+            password,
+            existingUser.password
+        );
+
+        if (!isMatch) {
+            return res.status(401).json({
+                message: "Invalid Email or Password"
+            });
+        }
+
+        res.status(200).json({
+            message: "Login Successful"
+        });
+
+    } catch (err) {
+        res.status(500).json({
+            message: "Login Failed"
+        });
+    }
+});
+
 app.post('/products', async (req, res) => {
     try {
         const newProduct = new Product({
